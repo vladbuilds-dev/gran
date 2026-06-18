@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Грань — барбершоп</title>
+  <meta name="description" content="Барбершоп «Грань» — стрижка, борода и бритьё в атмосфере. Запись онлайн за 4 касания." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,600;0,700;0,800;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">ГРАНЬ</a>
+      <div class="nav-cta">
+        <a href="tel:+79001234567" class="btn btn-outline">Позвонить</a>
+        <a href="#zapis" class="btn btn-gold">Записаться</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="wrap">
+      <span class="kicker">Барбершоп в центре</span>
+      <h1>Грань между <span class="foil">стрижкой</span> и ритуалом</h1>
+      <p>Стрижка, борода и бритьё опасной бритвой в атмосфере, куда хочется возвращаться.</p>
+      <div class="btns">
+        <a href="#zapis" class="btn btn-gold">Записаться онлайн</a>
+        <a href="#services" class="btn btn-outline">Услуги и цены</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- УСЛУГИ -->
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Прайс</span>
+        <h2>Услуги</h2>
+        <p>Чёткие цены без сюрпризов. Длительность — чтобы спланировать день.</p>
+      </div>
+      <div class="svc-list">
+        <div class="svc"><div><h3>Мужская стрижка</h3><span class="dur">45 минут</span></div><div class="lead-dots"></div><div class="price">1500 ₽</div></div>
+        <div class="svc"><div><h3>Стрижка + борода</h3><span class="dur">60 минут</span></div><div class="lead-dots"></div><div class="price">2200 ₽</div></div>
+        <div class="svc"><div><h3>Моделирование бороды</h3><span class="dur">30 минут</span></div><div class="lead-dots"></div><div class="price">900 ₽</div></div>
+        <div class="svc"><div><h3>Бритьё опасной бритвой</h3><span class="dur">40 минут</span></div><div class="lead-dots"></div><div class="price">1200 ₽</div></div>
+        <div class="svc"><div><h3>Отец + сын</h3><span class="dur">60 минут</span></div><div class="lead-dots"></div><div class="price">2500 ₽</div></div>
+        <div class="svc"><div><h3>Камуфляж седины</h3><span class="dur">30 минут</span></div><div class="lead-dots"></div><div class="price">1000 ₽</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- БАРБЕРЫ -->
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Мастера</span>
+        <h2>Наши барберы</h2>
+        <p>Каждый — со своим почерком. Выбери своего при записи.</p>
+      </div>
+      <div class="team-grid">
+        <div class="barber">
+          <div class="ph" style="display:flex;align-items:center;justify-content:center;"><span class="foil" style="font-family:'Bodoni Moda',serif;font-size:96px;">А</span></div>
+          <h3>Артём</h3><div class="spec">Фейды и классика</div>
+        </div>
+        <div class="barber">
+          <div class="ph" style="display:flex;align-items:center;justify-content:center;"><span class="foil" style="font-family:'Bodoni Moda',serif;font-size:96px;">Г</span></div>
+          <h3>Глеб</h3><div class="spec">Борода и бритьё</div>
+        </div>
+        <div class="barber">
+          <div class="ph" style="display:flex;align-items:center;justify-content:center;"><span class="foil" style="font-family:'Bodoni Moda',serif;font-size:96px;">М</span></div>
+          <h3>Марк</h3><div class="spec">Авторские стрижки</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ЗАПИСЬ -->
+  <section class="booking" id="zapis">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Запись за 4 касания</span>
+        <h2>Собери свой визит</h2>
+        <p>Выбери мастера, услугу, день и время — справа соберётся твой билет.</p>
+      </div>
+      <div class="booking-grid">
+        <div class="choices">
+          <div class="choice">
+            <div class="choice-label">1 · Мастер</div>
+            <div class="opts" data-field="master">
+              <button class="opt" data-val="Артём">Артём</button>
+              <button class="opt" data-val="Глеб">Глеб</button>
+              <button class="opt" data-val="Марк">Марк</button>
+            </div>
+          </div>
+          <div class="choice">
+            <div class="choice-label">2 · Услуга</div>
+            <div class="opts" data-field="service">
+              <button class="opt" data-val="Мужская стрижка" data-price="1500">Стрижка · 1500 ₽</button>
+              <button class="opt" data-val="Стрижка + борода" data-price="2200">Стрижка + борода · 2200 ₽</button>
+              <button class="opt" data-val="Моделирование бороды" data-price="900">Борода · 900 ₽</button>
+              <button class="opt" data-val="Бритьё опасной бритвой" data-price="1200">Бритьё · 1200 ₽</button>
+              <button class="opt" data-val="Отец + сын" data-price="2500">Отец + сын · 2500 ₽</button>
+              <button class="opt" data-val="Камуфляж седины" data-price="1000">Камуфляж · 1000 ₽</button>
+            </div>
+          </div>
+          <div class="choice">
+            <div class="choice-label">3 · День</div>
+            <div class="opts" data-field="day" id="days"></div>
+          </div>
+          <div class="choice">
+            <div class="choice-label">4 · Время</div>
+            <div class="opts" data-field="time">
+              <button class="opt" data-val="10:00">10:00</button>
+              <button class="opt" data-val="11:30">11:30</button>
+              <button class="opt" data-val="13:00">13:00</button>
+              <button class="opt" data-val="14:30">14:30</button>
+              <button class="opt" data-val="16:00">16:00</button>
+              <button class="opt" data-val="17:30">17:30</button>
+              <button class="opt" data-val="19:00">19:00</button>
+            </div>
+          </div>
+          <div class="fields">
+            <input type="text" id="b-name" placeholder="Как вас зовут" />
+            <input type="tel" id="b-phone" placeholder="Телефон" />
+          </div>
+        </div>
+
+        <div class="ticket">
+          <div class="t-top"><b>ГРАНЬ</b> · MEMBER PASS</div>
+          <div class="t-row"><span>Мастер</span><b id="t-master">—</b></div>
+          <div class="t-row"><span>Услуга</span><b id="t-service">—</b></div>
+          <div class="t-row"><span>Дата</span><b id="t-day">—</b></div>
+          <div class="t-row"><span>Время</span><b id="t-time">—</b></div>
+          <div class="t-total"><span>Итого</span><b id="t-price">—</b></div>
+          <button class="btn btn-gold" id="b-submit">Записаться</button>
+          <div id="b-result"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ОТЗЫВЫ -->
+  <section>
+    <div class="wrap">
+      <div class="section-head"><span class="kicker">Отзывы</span><h2>Что говорят гости</h2></div>
+      <div class="rev-grid">
+        <div class="rev"><div class="stars">★★★★★</div><p>«Лучший фейд в городе. Атмосфера — отдельный кайф, виски в подарок и музыка как надо.»</p><div class="who">Кирилл</div></div>
+        <div class="rev"><div class="stars">★★★★★</div><p>«Хожу к Глебу на бороду уже год. Опасная бритва — это ритуал, после которого чувствуешь себя королём.»</p><div class="who">Денис</div></div>
+        <div class="rev"><div class="stars">★★★★★</div><p>«Записался онлайн за минуту, пришёл — всё готово. Привёл сына, теперь стрижёмся вместе.»</p><div class="who">Антон</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- КОНТАКТЫ -->
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <span class="kicker">Как нас найти</span>
+      <h2>Грань ждёт</h2>
+      <div class="info">
+        <div><span>Адрес</span>г. Москва, ул. Кузнецкая, 7</div>
+        <div><span>Часы</span>Ежедневно · 10:00–21:00</div>
+        <div><span>Телефон</span>+7 (900) 123-45-67</div>
+      </div>
+      <a href="#zapis" class="btn btn-gold">Записаться онлайн</a>
+      <div class="map">
+        <iframe src="https://maps.google.com/maps?q=Moscow%20city%20center&t=&z=14&ie=UTF8&iwloc=&output=embed" loading="lazy" title="Карта"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <div>© <span id="year"></span> Барбершоп «Грань»</div>
+      <div>г. Москва, ул. Кузнецкая, 7 · 10:00–21:00</div>
+      <div><a href="tel:+79001234567">+7 (900) 123-45-67</a></div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

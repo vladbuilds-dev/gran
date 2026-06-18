@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Админ — Грань</title>
+  <meta name="robots" content="noindex" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Экран входа -->
+  <div class="admin-wrap" id="gate">
+    <div class="admin-gate">
+      <h1>Админ · <span class="foil">Грань</span></h1>
+      <p class="sub">Панель заявок. Доступ по паролю.</p>
+      <p class="demo-hint">Демо-доступ. Пароль: <code id="pw">gran2026</code> <button id="copy">копировать</button></p>
+      <input type="password" id="pass" placeholder="Введите пароль" />
+      <button class="btn btn-gold" id="enter">Войти</button>
+      <div id="err"></div>
+    </div>
+  </div>
+
+  <!-- Панель заявок -->
+  <div class="admin-panel" id="panel" style="display:none">
+    <div class="top">
+      <h1>Заявки · <span class="foil">Грань</span></h1>
+      <div class="actions">
+        <a href="index.html" class="btn btn-outline">На сайт</a>
+        <button class="btn btn-outline" id="clear">Очистить</button>
+        <button class="btn btn-outline" id="logout">Выйти</button>
+      </div>
+    </div>
+    <table class="tbl" id="tbl">
+      <thead>
+        <tr><th>№</th><th>Имя</th><th>Телефон</th><th>Мастер</th><th>Услуга</th><th>Дата</th><th>Время</th><th>Цена</th></tr>
+      </thead>
+      <tbody id="tbl-body"></tbody>
+    </table>
+    <div class="empty" id="empty" style="display:none">Заявок пока нет. Оставь запись на главной — и она появится здесь.</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
